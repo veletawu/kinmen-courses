@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:44:10+08:00",
+  "updatedAt": "2026-12-22T16:30:00+08:00",
   "courses": [
     {
       "audience": "國小教師",
@@ -47,6 +47,81 @@
       "startDate": "2027-01-06",
       "summary": "本課程為教師研習，主題為ChatGPT與Google應用於教師文書與評量實作。參加對象為國中、國小及幼兒園校長、主任、組長與教師。",
       "title": "115年AI導入數位教學示範學校-ChatGPT × Google 教師文書與評量實作",
+      "township": "金寧鄉"
+    },
+    {
+      "audience": "親子（0-6歲幼兒及家長）",
+      "category": "親子課程",
+      "dateText": "2026-12-23 10:00",
+      "feeNote": "免費（詳見來源）",
+      "location": "金門縣托育資源中心（蘭湖館）, 891瓊林里瓊徑路35號",
+      "organizer": "金門縣政府社會處",
+      "regDeadline": "",
+      "regText": "線上報名",
+      "sourceName": "金門縣扎根零歲共同行事曆",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=NDhoZGdsZ2RuZzQ0YnQyMzFjbjhzNmhhYTcgZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn",
+      "startDate": "2026-12-23",
+      "summary": "社會處【親子活動】蘭湖館(1-1.5歲)小小探險員-聖誕快樂",
+      "township": ""
+    },
+    {
+      "audience": "親子（0-6歲幼兒及家長）",
+      "category": "親子課程",
+      "dateText": "2026-12-24 10:00",
+      "feeNote": "免費（詳見來源）",
+      "location": "金門縣托育資源中心（蘭湖館）, 891瓊林里瓊徑路35號",
+      "organizer": "金門縣政府社會處",
+      "regDeadline": "",
+      "regText": "線上報名",
+      "sourceName": "金門縣扎根零歲共同行事曆",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=MTJzaWc4dGYzNDdzYXRnMzE1NjBuMjg1c2ggZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn",
+      "startDate": "2026-12-24",
+      "summary": "社會處【親子活動】蘭湖館(1.5-3歲)小小藝術家-聖誕樹轉呀轉",
+      "township": ""
+    },
+    {
+      "audience": "親子（0-6歲幼兒及家長）",
+      "category": "親子課程",
+      "dateText": "2026-12-26 10:00",
+      "feeNote": "免費（詳見來源）",
+      "location": "金門縣文化局圖書館, 893環島北路一段66號",
+      "organizer": "金門縣政府文化局",
+      "regDeadline": "",
+      "regText": "免報名直接現場參加",
+      "sourceName": "金門縣扎根零歲共同行事曆",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=NmdlYTNkbW90bmttaWNmNm5qMmpxOXY2bHJfMjAyNjEyMjZUMDIwMDAwWiBlNDQ4MzBjM2QzY2NiZDVhZTc3ZDA3M2M4Y2Y1MjIzOGZjYjY1NGZhZTA5YmM2NWNjZTU2ZTg5ZGY0NzcxYTQ1QGc",
+      "startDate": "2026-12-26",
+      "summary": "扎根零歲－外文故事屋",
+      "township": "金城鎮"
+    },
+    {
+      "audience": "親子（0-6歲幼兒及家長）",
+      "category": "親子課程",
+      "dateText": "2026-12-27 10:00",
+      "feeNote": "免費（詳見來源）",
+      "location": "金門縣文化局圖書館, 893環島北路一段66號",
+      "organizer": "金門縣政府文化局",
+      "regDeadline": "",
+      "regText": "免報名直接現場參加",
+      "sourceName": "金門縣扎根零歲共同行事曆",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=NzZ2OWFwcTRpdjk2MXJqMTFndTVsbjg5ajRfMjAyNjEyMjdUMDIwMDAwWiBlNDQ4MzBjM2QzY2NiZDVhZTc3ZDA3M2M4Y2Y1MjIzOGZjYjY1NGZhZTA5YmM2NWNjZTU2ZTg5ZGY0NzcxYTQ1QGc",
+      "startDate": "2026-12-27",
+      "summary": "扎根零歲－中文故事屋",
+      "township": "金城鎮"
+    },
+    {
+      "audience": "親子（0-6歲幼兒及家長）",
+      "category": "親子課程",
+      "dateText": "2027-01-10 08:10",
+      "feeNote": "免費（詳見來源）",
+      "location": "古寧附幼",
+      "organizer": "金門縣政府教育處",
+      "regDeadline": "",
+      "regText": "本縣育有6歲以下幼兒之親子",
+      "sourceName": "金門縣扎根零歲共同行事曆",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=NWllYmNkOWxyaTE1ZGhoZ2ttbGNrZTBia2MgZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn",
+      "startDate": "2027-01-10",
+      "summary": "古寧附幼辦古寧社區探索趣",
       "township": "金寧鄉"
     }
   ]
