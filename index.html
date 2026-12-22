@@ -139,7 +139,7 @@ function render(){
   ${c.summary?`<p class="sum">${esc(c.summary)}</p>`:''}
   <p class="meta">來源：${esc(c.sourceName)}</p>
   <div class="actions">
-   <a class="reg" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">點這裡報名</a>
+   <a class="reg" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">看詳情</a>
    ${phone?`<a href="tel:${phone[0].replaceAll('-','')}">打電話 ${phone[0]}</a>`:''}
    ${ics(c)?`<a href="${ics(c)}" download="課程.ics">加入行事曆</a><a href="${gcal(c)}" target="_blank" rel="noopener">Google 日曆</a>`:''}
    <button class="fav ${favs.has(c.sourceUrl)?'on':''}" data-fav="${esc(c.sourceUrl)}">★ 收藏</button>
