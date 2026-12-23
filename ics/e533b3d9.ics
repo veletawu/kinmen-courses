@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:e533b3d9.ics@kinmen-courses
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:相揪來運動
+LOCATION:金湖鎮樂齡學習中心（金湖鎮林森路6-2號3樓）
+DESCRIPTION:115/12/23、12/28、12/30 14:30-15:30 | 金湖鎮樂齡學習中心 | 免費 | 洽詢電話 082-335983 | https://moe.senioredu.moe.gov.tw/Home/News?side_nav=ContentSeniorCenter&load_url=SeniorCenterMoreNewsDataRead%3FseniorCenterMessageFileViewModel.enFormId%3Do1VCgjjy3mK4pIs_aTfVKEQ_c_c
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR
