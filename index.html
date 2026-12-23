@@ -9,7 +9,7 @@
 :root{--bg:#f6f7f9;--card:#fff;--text:#1c2430;--muted:#5b6675;--line:#dde3ea;--accent:#0e7c86;--accent2:#e4572e;--chip:#eef2f5}
 @media(prefers-color-scheme:dark){:root{--bg:#10161d;--card:#1a232e;--text:#eef3f7;--muted:#a7b4c2;--line:#2c3947;--chip:#24313f}}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-header{background:linear-gradient(135deg,#0e7c86,#14532d);color:#fff;padding:22px 16px 18px}
+header{background:linear-gradient(120deg,#0e7c86,#16a34a 55%,#f59e0b);color:#fff;padding:22px 16px 18px}
 .wrap{max-width:960px;margin:0 auto;padding:0 14px}
 h1{margin:0 0 6px;font-size:1.45rem;line-height:1.3}
 .desc{margin:0;font-size:.92rem;opacity:.94}
@@ -30,7 +30,7 @@ button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 select{font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);max-width:100%}
 .grid{display:grid;grid-template-columns:1fr;gap:14px;padding:6px 0 30px}
 @media(min-width:720px){.grid{grid-template-columns:1fr 1fr}h1{font-size:1.9rem}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-top:6px solid #0e7c86;border-radius:16px;padding:16px;box-shadow:0 4px 16px rgba(14,124,134,.10)}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
 .tag{font-size:.78rem;background:var(--chip);border-radius:999px;padding:2px 9px;color:var(--muted)}
 .tag.fee{background:#e7f5ee;color:#146c2e;font-weight:700}
@@ -150,7 +150,7 @@ function render(){
   <div class="actions">
    <a class="reg" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">看詳情</a>
    ${phone?`<a href="tel:${phone[0].replaceAll('-','')}">打電話 ${phone[0]}</a>`:''}
-   ${ics(c)?`<a href="#" data-ics="${esc(c.title)}" data-date="${esc(c.startDate)}" data-loc="${esc(c.location||'')}" data-desc="${esc([c.dateText,c.organizer,c.feeNote,c.regText,c.sourceUrl].filter(Boolean).join(' | '))}">加入行事曆</a><a href="${gcal(c)}" target="_blank" rel="noopener">Google 日曆</a>`:''}
+   ${ics(c)?(/Line\//i.test(navigator.userAgent)?`<a href="${gcal(c)}" target="_blank" rel="noopener">加入行事曆</a>`:`<a href="#" data-ics="${esc(c.title)}" data-date="${esc(c.startDate)}" data-loc="${esc(c.location||'')}" data-desc="${esc([c.dateText,c.organizer,c.feeNote,c.regText,c.sourceUrl].filter(Boolean).join(' | '))}">加入行事曆</a><a href="${gcal(c)}" target="_blank" rel="noopener">Google 日曆</a>`):''}
    <button class="fav ${favs.has(c.sourceUrl)?'on':''}" data-fav="${esc(c.sourceUrl)}">★ 收藏</button>
   </div></article>`}).join('');
  document.querySelectorAll('[data-ics]').forEach(a=>a.onclick=e=>{e.preventDefault();
