@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:2ef9d997.ics@kinmen-courses
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:烏克麗麗彈唱
+LOCATION:金城鎮樂齡學習中心（金城鎮北門里民生路2號5樓）
+DESCRIPTION:115/12/28 09:00-11:00（每週一） | 金城鎮樂齡學習中心 | 免費 | 洽詢電話 082-325058 | https://moe.senioredu.moe.gov.tw/Home/News?side_nav=ContentSeniorCenter&load_url=SeniorCenterMoreNewsDataRead%3FseniorCenterMessageFileViewModel.enFormId%3DfybOC6wsiOyUTL7vBwH2cw_c_c
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR
