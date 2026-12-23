@@ -163,8 +163,8 @@ function render(){
   const d=a.dataset.date.replaceAll('-','');
   const end=new Date(a.dataset.date+'T00:00:00');end.setDate(end.getDate()+1);
   const en=end.toISOString().slice(0,10).replaceAll('-','');
-  const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//kinmen-courses//TW','BEGIN:VEVENT','UID:'+Date.now()+'@kinmen-courses','DTSTART;VALUE=DATE:'+d,'DTEND;VALUE=DATE:'+en,'SUMMARY:'+a.dataset.ics,'LOCATION:'+a.dataset.loc,'DESCRIPTION:'+a.dataset.desc,'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:明天有課程','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
-  const url=URL.createObjectURL(new Blob([txt],{type:'text/calendar;charset=utf-8'}));
+  const txt=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//kinmen-courses//TW','BEGIN:VEVENT','UID:'+Date.now()+'@kinmen-courses','DTSTART;VALUE=DATE:'+d,'DTEND;VALUE=DATE:'+en,'SUMMARY:'+a.dataset.ics.replace(/([,;\\])/g,'\\$1'),'LOCATION:'+a.dataset.loc.replace(/([,;\\])/g,'\\$1'),'DESCRIPTION:'+a.dataset.desc.replace(/([,;\\])/g,'\\$1'),'BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:明天有課程','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  const url=URL.createObjectURL(new Blob(['\ufeff'+txt],{type:'text/calendar;charset=utf-8'}));
   const l=document.createElement('a');l.href=url;l.download=a.dataset.ics+'.ics';document.body.appendChild(l);l.click();l.remove();
   setTimeout(()=>URL.revokeObjectURL(url),3000);
   let t=document.getElementById('toast');
