@@ -183,8 +183,8 @@ let lastY=0;addEventListener('scroll',()=>{const y=scrollY;if(y>lastY&&y>120)$('
 $('#favBtn').onclick=()=>{state.fav=!state.fav;render();$('#filters').classList.remove('open')};
 $('#srcSel').onchange=e=>{state.src=e.target.value;render();$('#filters').classList.remove('open')};
 $('#feeSel').onchange=e=>{state.fee=e.target.value;render();$('#filters').classList.remove('open')};
-const elderBtn=$('#elderBtn');
-function setElder(on){document.body.classList.toggle('elder',on);elderBtn.classList.toggle('on',on);localStorage.setItem('elder',on?'1':'0')}
+const elderBtn=$('#elderBtn2');
+function setElder(on){document.body.classList.toggle('elder',on);elderBtn.textContent=on?'👵 長輩模式：開啟中（點此關閉）':'👵 長輩模式：字放大';localStorage.setItem('elder',on?'1':'0')}
 elderBtn.onclick=()=>setElder(!document.body.classList.contains('elder'));
 setElder(localStorage.getItem('elder')==='1');
 fetch('courses.json?t='+Date.now()).then(r=>r.json()).then(d=>{
