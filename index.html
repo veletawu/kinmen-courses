@@ -168,9 +168,9 @@ function render(){
   const l=document.createElement('a');l.href=url;l.download=a.dataset.ics+'.ics';document.body.appendChild(l);l.click();l.remove();
   setTimeout(()=>URL.revokeObjectURL(url),3000);
   let t=document.getElementById('toast');
-  if(!t){t=document.createElement('div');t.id='toast';t.style.cssText='position:fixed;left:16px;right:16px;bottom:20px;background:#14532d;color:#fff;padding:14px 16px;border-radius:14px;z-index:99;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.3)';document.body.appendChild(t)}
+  if(!t){t=document.createElement('div');t.id='toast';t.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:20px;max-width:88vw;background:#14532d;color:#fff;padding:10px 14px;border-radius:12px;z-index:99;text-align:center;font-size:.92rem;line-height:1.5;box-shadow:0 6px 24px rgba(0,0,0,.3)';t.onclick=()=>t.style.display='none';document.body.appendChild(t)}
   t.innerHTML='✓ 已下載，請點開下載的檔案，按「加入」就完成。<br>找不到檔案時，改點「Google 日曆」。';
-  t.style.display='block';setTimeout(()=>t.style.display='none',5000);
+  t.style.display='block';setTimeout(()=>t.style.display='none',3500);
  });
  document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{
   const u=b.dataset.fav;favs.has(u)?favs.delete(u):favs.add(u);
