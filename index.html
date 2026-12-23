@@ -144,7 +144,7 @@ function render(){
  $('#empty').hidden=list.length>0;
  $('#grid').innerHTML=list.map(c=>{
   const phone=(c.regText||'').match(/09\d{2}-?\d{3}-?\d{3}|08\d{2}-?\d{6}/);
-  return `<article class="card"><div class="band">${({教師研習:'📚',職訓就業:'💼',樂齡課程:'🌿',親子課程:'🧸'}[c.category]||'📖')} ${esc(c.category||'課程')}</div>
+  return `<article class="card"><div class="band"><span style="font-size:2.4rem;line-height:1">${({教師研習:'📚',職訓就業:'💼',樂齡課程:'👵',親子課程:'🧸'}[c.category]||'📖')}</span> ${esc(c.category||'課程')}</div>
   <div class="tags"><span class="tag" style="background:#7a4a21;color:#fff;font-weight:600">來源：${esc(c.sourceName)}</span><span class="tag">${esc(c.category)}</span>${c.township?`<span class="tag">${esc(c.township)}</span>`:''}<span class="tag fee">${esc(c.feeNote||'費用見來源')}</span></div>
   <h2>${esc(c.title)}</h2>
   ${c.dateText?`<p class="meta">開課日期 <b>${esc(c.dateText)}</b></p>`:''}
