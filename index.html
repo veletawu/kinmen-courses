@@ -55,10 +55,14 @@ body.elder .tag{font-size:.92rem;padding:4px 12px}
 </head>
 <body>
 <header><div class="wrap">
+<p style="color:#0f4c5c;font-size:.9rem;margin:0 0 4px">課程資訊（非觀光活動）</p>
 <h1>學在金門｜公務單位課程資訊看板</h1>
 <p class="desc">本看板彙整縣政府、鄉鎮公所及中央駐金單位的課程資訊，每日更新，並逐門標明來源與費用，方便鄉親一次掌握。</p>
 <p class="desc" style="margin-top:6px">報名前請點選來源連結，確認名額與參加資格。本看板為民間彙整服務，非政府官方網站，課程內容以主辦單位公告為準。</p>
-<span class="updated" id="updated">載入中…</span>
+<div style="margin:12px 0"><button id="elderBtn2" style="background:#e9a426;color:#3a2a00;font-weight:700;border:none;padding:14px 26px;font-size:1.05rem">👵 長輩模式：字放大</button></div>
+<div id="updated" style="color:var(--text);margin:8px 0">載入中…</div>
+<div id="news" style="background:#7ec8e3;color:#083344;border-radius:12px;padding:12px 16px;font-weight:600;margin:10px 0"></div>
+<div id="stats" style="display:flex;gap:8px;margin:10px 0"></div>
 </div></header>
 <div class="wrap">
 <div class="toolbar">
@@ -118,6 +122,9 @@ function gcal(c){
  return 'https://calendar.google.com/calendar/render?'+p;
 }
 function render(){
+ const soon=courses.filter(c=>c.regDeadline&&new Date(c.regDeadline)>=new Date(new Date().toDateString())&&new Date(c.regDeadline)<=new Date(Date.now()+7*864e5)).length;
+ $('#news').textContent=soon?`📣 最新消息：有 ${soon} 門課程 7 天內報名截止，請把握時間。`:'📣 最新消息：課程每日更新，歡迎查詢。';
+ $('#stats').innerHTML=`<span style="background:#0f4c5c;color:#fff;border-radius:999px;padding:4px 14px;font-weight:600">共 ${courses.length} 門</span><span style="background:#c0392b;color:#fff;border-radius:999px;padding:4px 14px;font-weight:600">7 天內截止 ${soon} 門</span>`;
  const cats=[...new Set(courses.map(c=>c.category).filter(Boolean))];
  chips($('#catChips'),cats,'cat','全部');
  chips($('#audChips'),auds,'aud','全部對象');
