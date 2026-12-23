@@ -18,7 +18,7 @@ h1{margin:0 0 6px;font-size:1.45rem;line-height:1.3}
 .row{display:flex;gap:8px;align-items:center}
 input[type=search]{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font-size:1rem}
 button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:9px 14px;white-space:nowrap}
-button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+button.on{background:var(--accent);color:#fff;border-color:var(--accent)} #audChips button.on{background:#5b4a8a;border-color:#5b4a8a} #townChips button.on{background:#c0392b;border-color:#c0392b} #favBtn.on{background:#e9a426;color:#3a2a00;border-color:#e9a426}
 #elderBtn{background:#e9a426;color:#3a2a00;font-weight:700;border:none} #elderBtn.on{background:#1e7d32;color:#fff}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
@@ -147,16 +147,15 @@ function render(){
   return `<article class="card"><div class="band">${({教師研習:'📚',職訓就業:'💼',樂齡課程:'🌿',親子課程:'🧸'}[c.category]||'📖')} ${esc(c.category||'課程')}</div>
   <div class="tags"><span class="tag" style="background:#7a4a21;color:#fff;font-weight:600">來源：${esc(c.sourceName)}</span><span class="tag">${esc(c.category)}</span>${c.township?`<span class="tag">${esc(c.township)}</span>`:''}<span class="tag fee">${esc(c.feeNote||'費用見來源')}</span></div>
   <h2>${esc(c.title)}</h2>
-  ${c.dateText?`<p class="meta">上課：<b>${esc(c.dateText)}</b></p>`:''}
-  ${c.location?`<p class="meta">地點：<b>${esc(c.location)}</b></p>`:''}
+  ${c.dateText?`<p class="meta">開課日期 <b>${esc(c.dateText)}</b></p>`:''}
+  ${c.location?`<p class="meta">課程地點 <b>${esc(c.location)}</b></p>`:''}
   ${c.organizer?`<p class="meta">主辦：${esc(c.organizer)}</p>`:''}
-  ${c.audience?`<p class="meta">對象：${esc(c.audience)}</p>`:''}
-  ${c.regText?`<p class="meta">報名：${esc(c.regText)}</p>`:''}
+  ${c.audience?`<p class="meta">招生對象 ${esc(c.audience)}</p>`:''}
+  ${c.regText?`<p class="meta">報名日期 ${esc(c.regText)}</p>`:''}
   ${c.summary?`<p class="sum">${esc(c.summary)}</p>`:''}
-  <p class="meta">來源：${esc(c.sourceName)}</p>
-  <div class="actions">
+    <div class="actions">
    <a class="reg" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">看詳情</a>
-   ${phone?`<a href="tel:${phone[0].replaceAll('-','')}">打電話 ${phone[0]}</a>`:''}
+   ${phone?`<a href="tel:${phone[0].replaceAll('-','')}">📞 ${phone[0]}</a>`:''}
    ${ics(c)?(/Line\//i.test(navigator.userAgent)?`<a href="${gcal(c)}" target="_blank" rel="noopener">加入行事曆</a>`:`<a href="#" data-ics="${esc(c.title)}" data-date="${esc(c.startDate)}" data-loc="${esc(c.location||'')}" data-desc="${esc([c.dateText,c.organizer,c.feeNote,c.regText,c.sourceUrl].filter(Boolean).join(' | '))}">加入行事曆</a><a href="${gcal(c)}" target="_blank" rel="noopener">Google 日曆</a>`):''}
    <button class="fav ${favs.has(c.sourceUrl)?'on':''}" data-fav="${esc(c.sourceUrl)}">★ 收藏</button>
   </div></article>`}).join('');
