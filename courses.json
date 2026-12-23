@@ -1,36 +1,21 @@
 {
-  "updatedAt": "2026-12-22T16:43:00+08:00",
+  "updatedAt": "2026-12-23T09:10:28+08:00",
   "courses": [
     {
       "audience": "國小教師",
       "category": "教師研習",
-      "dateText": "2026/12/22(二)至2026/12/22(二)",
-      "feeNote": "0元",
+      "dateText": "上課日期：2026/12/23(三)至2026/12/23(三)",
+      "feeNote": "繳費金額：0元",
       "location": "金門縣金城鎮大古崗101號",
-      "organizer": "金門縣立古城國小",
-      "regDeadline": "2026-12-22",
-      "regText": "報名日期：2026/12/18(五)起至2026/12/22(二)止，開放線上報名",
-      "sourceName": "其他來源 全國教師在職進修資訊網",
-      "sourceUrl": "https://www2.inservice.edu.tw/NAPP/CourseView.aspx?cid=5848473",
-      "startDate": "2026-12-22",
-      "summary": "115學年度古城國小公開觀課，由陳珮珮老師授課。參加對象為國小教師，繳費金額0元。",
-      "title": "115學年度古城國小公開觀課-陳珮珮老師",
-      "township": "金城鎮"
-    },
-    {
-      "audience": "親子（0-6歲幼兒及家長）",
-      "category": "親子課程",
-      "dateText": "2026-12-23 10:00",
-      "feeNote": "免費（詳見來源）",
-      "location": "金門縣托育資源中心（蘭湖館）, 891瓊林里瓊徑路35號",
-      "organizer": "金門縣政府社會處",
-      "regDeadline": "",
-      "regText": "線上報名",
-      "sourceName": "金門縣扎根零歲共同行事曆",
-      "sourceUrl": "https://www.google.com/calendar/event?eid=NDhoZGdsZ2RuZzQ0YnQyMzFjbjhzNmhhYTcgZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn",
+      "organizer": "金門縣縣立古城國小",
+      "regDeadline": "2026-12-23",
+      "regText": "報名日期：2026/12/18(五)起至2026/12/23(三)止；未開放線上報名",
+      "sourceName": "其他來源-全國教師在職進修資訊網",
+      "sourceUrl": "https://www5.inservice.edu.tw/NAPP/CourseView.aspx?cid=5848475",
       "startDate": "2026-12-23",
-      "summary": "社會處【親子活動】蘭湖館(1-1.5歲)小小探險員-聖誕快樂",
-      "township": ""
+      "summary": "古城國小辦理115學年度公開觀課，由吳苡謙老師授課，參加對象為國小教師。課程於金城鎮大古崗101號舉行，繳費金額為0元。",
+      "title": "115學年度古城國小公開觀課-吳苡謙老師",
+      "township": "金城鎮"
     },
     {
       "audience": "樂齡（55歲以上）",
@@ -67,17 +52,17 @@
     {
       "audience": "親子（0-6歲幼兒及家長）",
       "category": "親子課程",
-      "dateText": "2026-12-24 10:00",
+      "dateText": "2026-12-23 10:00",
       "feeNote": "免費（詳見來源）",
       "location": "金門縣托育資源中心（蘭湖館）, 891瓊林里瓊徑路35號",
       "organizer": "金門縣政府社會處",
       "regDeadline": "",
       "regText": "線上報名",
       "sourceName": "金門縣扎根零歲共同行事曆",
-      "sourceUrl": "https://www.google.com/calendar/event?eid=MTJzaWc4dGYzNDdzYXRnMzE1NjBuMjg1c2ggZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn",
-      "startDate": "2026-12-24",
-      "summary": "社會處【親子活動】蘭湖館(1.5-3歲)小小藝術家-聖誕樹轉呀轉",
-      "township": ""
+      "sourceUrl": "https://www.google.com/calendar/event?eid=NDhoZGdsZ2RuZzQ0YnQyMzFjbjhzNmhhYTcgZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn",
+      "startDate": "2026-12-23",
+      "summary": "社會處【親子活動】蘭湖館(1-1.5歲)小小探險員-聖誕快樂",
+      "township": "金湖鎮"
     },
     {
       "audience": "樂齡（55歲以上）",
@@ -94,6 +79,21 @@
       "regText": "洽詢電話 082-325058",
       "summary": "講師成竑興。",
       "sourceUrl": "https://moe.senioredu.moe.gov.tw/Home/News?side_nav=ContentSeniorCenter&load_url=SeniorCenterMoreNewsDataRead%3FseniorCenterMessageFileViewModel.enFormId%3DfybOC6wsiOyUTL7vBwH2cw_c_c"
+    },
+    {
+      "audience": "親子（0-6歲幼兒及家長）",
+      "category": "親子課程",
+      "dateText": "2026-12-24 10:00",
+      "feeNote": "免費（詳見來源）",
+      "location": "金門縣托育資源中心（蘭湖館）, 891瓊林里瓊徑路35號",
+      "organizer": "金門縣政府社會處",
+      "regDeadline": "",
+      "regText": "線上報名",
+      "sourceName": "金門縣扎根零歲共同行事曆",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=MTJzaWc4dGYzNDdzYXRnMzE1NjBuMjg1c2ggZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn",
+      "startDate": "2026-12-24",
+      "summary": "社會處【親子活動】蘭湖館(1.5-3歲)小小藝術家-聖誕樹轉呀轉",
+      "township": "金湖鎮"
     },
     {
       "audience": "樂齡（55歲以上）",
@@ -169,25 +169,25 @@
       "sourceName": "其他來源 全國教師在職進修資訊網",
       "sourceUrl": "https://www5.inservice.edu.tw/NAPP/CourseView.aspx?cid=5837942",
       "startDate": "2027-01-06",
-      "summary": "本課程為教師研習，主題為ChatGPT與Google應用於教師文書與評量實作。參加對象為國中、國小及幼兒園校長、主任、組長與教師。",
+      "summary": "教師研習課程，結合ChatGPT與Google工具進行教師文書與評量實作。課程於金寧鄉舉行，參加對象為國中、國小及幼兒園校長、主任、組長與教師。",
       "title": "115年AI導入數位教學示範學校-ChatGPT × Google 教師文書與評量實作",
       "township": "金寧鄉"
     },
     {
-      "audience": "符合資格之失業者，包括失業民眾、15歲以上未滿18歲未就學未就業少年、長期失業者及特定對象失業者",
+      "audience": "符合資格之失業者，包括無勞保失業民眾、工會勞保／漁保／農保者、持有有效居留證之無國籍失業者、15歲以上未滿18歲未就學未就業少年、長期失業者及特定對象失業者",
       "category": "職訓就業",
       "dateText": "116年1月8日至4月4日，每星期上課五天，每日8小時，早上8時至12時、下午1時至5時，總計360小時",
-      "feeNote": "政府補助80%，自付20%即NT$7,983；特定對象全額補助（依政府審查資格）",
-      "location": "",
-      "organizer": "勞動部勞動力發展署北基宜花金馬分署",
+      "feeNote": "一般失業者政府補助80%、自付20% NT$7,983；特定對象失業者全額補助資格須經政府審查符合資格",
+      "location": "金門縣金城鎮珠浦西路12號3樓教室（甄試地點）",
+      "organizer": "勞動部勞動力發展署北基宜花金馬分署（委託社團法人中華民國職業安全暨勞動力職能學術研究發展協會執行）",
       "regDeadline": "2026-12-28",
-      "regText": "即日起開放報名至115年12月28日17時止，預計招訓30名；12月30日辦理甄試，筆試上午10時、口試下午2時起於金門縣金城鎮珠浦西路12號3樓教室，洽詢0971-799289蔡先生",
+      "regText": "即日起開放報名至115年12月28日17時止，預計招訓30名；報名網址：https://reurl.cc/lnqln6，洽詢電話0971-799289蔡先生。12月30日辦理甄試，經甄試合格後通知錄訓。",
       "sourceName": "金門就業服務中心",
       "sourceUrl": "http://www.kmdn.gov.tw/1117/1271/1272/592575?cprint=pt",
       "startDate": "2027-01-08",
-      "summary": "失業者職業訓練課程，實作包含中西式美食、精緻烘焙、西式點心及咖啡飲料調製與拉花，並安排餐飲英文、門市管理、開店實務及求職技巧，協助學員投入餐飲職場。",
-      "title": "中西式美食及咖啡飲料調製訓練班",
-      "township": ""
+      "summary": "失業者職業訓練課程，實作涵蓋中式美食、精緻烘焙、西式點心、咖啡飲料調製與拉花，並安排餐飲英文、門市管理、開店實務及求職技巧。協助學員為投入餐飲職場做好準備。",
+      "title": "116年度第一次委託辦理失業者職業訓練—中西式美食及咖啡飲料調製訓練班",
+      "township": "金城鎮"
     },
     {
       "audience": "親子（0-6歲幼兒及家長）",
