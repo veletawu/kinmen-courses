@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:b4248f6f.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:116年度第一次委託辦理失業者職業訓練—中西式美食及咖啡飲料調製訓練班
+LOCATION:金門縣金城鎮珠浦西路12號3樓教室（甄試地點）
+DESCRIPTION:116年1月8日至4月4日，每星期上課五天，每日8小時，早上8時至12時、下午1時至5時，總計360小時 | 勞動部勞動力發展署北基宜花金馬分署（委託社團法人中華民國職業安全暨勞動力職能學術研究發展協會執行） | 一般失業者政府補助80%、自付20% NT$7\,983；特定對象失業者全額補助資格須經政府審查符合資格 | 即日起開放報名至115年12月28日17時止，預計招訓30名；報名網址：https://reurl.cc/lnqln6，洽詢電話0971-799289蔡先生。12月30日辦理甄試，經甄試合格後通知錄訓。 | http://www.kmdn.gov.tw/1117/1271/1272/592575?cprint=pt
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR
