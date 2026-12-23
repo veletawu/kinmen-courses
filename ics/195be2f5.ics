@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:195be2f5.ics@kinmen-courses
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:115學年度古城國小公開觀課-吳苡謙老師
+LOCATION:金門縣金城鎮大古崗101號
+DESCRIPTION:上課日期：2026/12/23(三)至2026/12/23(三) | 金門縣縣立古城國小 | 繳費金額：0元 | 報名日期：2026/12/18(五)起至2026/12/23(三)止；未開放線上報名 | https://www5.inservice.edu.tw/NAPP/CourseView.aspx?cid=5848475
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR
