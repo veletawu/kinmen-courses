@@ -156,7 +156,7 @@ function render(){
     <div class="actions">
    <a class="reg" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">看詳情</a>
    ${phone?`<a href="tel:${phone[0].replaceAll('-','')}">📞 ${phone[0]}</a>`:''}
-   ${ics(c)?`<a href="#" data-ics="${esc(c.title)}" data-date="${esc(c.startDate)}" data-loc="${esc(c.location||'')}" data-desc="${esc([c.dateText,c.organizer,c.feeNote,c.regText,c.sourceUrl].filter(Boolean).join(' | '))}">下載行事曆檔</a><a href="${gcal(c)}" target="_blank" rel="noopener">Google 日曆</a>`:''}
+   ${ics(c)?`<a href="#" data-ics="${esc(c.title)}" data-date="${esc(c.startDate)}" data-loc="${esc(c.location||'')}" data-desc="${esc([c.dateText,c.organizer,c.feeNote,c.regText,c.sourceUrl].filter(Boolean).join(' | '))}">📥 下載行事曆檔（Apple／Outlook 用）</a><a href="${gcal(c)}" target="_blank" rel="noopener">Google 日曆（開 Google 新增頁）</a>`:''}
    <button class="fav ${favs.has(c.sourceUrl)?'on':''}" data-fav="${esc(c.sourceUrl)}">★ 收藏</button>
   </div></article>`}).join('');
  document.querySelectorAll('[data-ics]').forEach(a=>a.onclick=e=>{e.preventDefault();
