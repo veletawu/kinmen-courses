@@ -49,7 +49,7 @@ body.elder{font-size:20px;line-height:1.8}
 body.elder .grid{grid-template-columns:1fr}
 body.elder h1{font-size:1.7rem}body.elder .card h2{font-size:1.35rem}
 body.elder button,body.elder .actions a,body.elder input[type=search]{padding:14px 20px;font-size:1.05rem}
-body.elder .meta,body.elder .sum,body.elder .desc{font-size:1.02rem}
+body.elder .meta,body.elder .sum,body.elder .desc{font-size:1.25rem;line-height:1.9}body.elder .card h2{font-size:1.6rem}body.elder .band{font-size:1.4rem}body.elder footer,body.elder .updated{font-size:1.1rem}
 body.elder .tag{font-size:.92rem;padding:4px 12px}
 </style>
 </head>
@@ -184,7 +184,7 @@ $('#favBtn').onclick=()=>{state.fav=!state.fav;render();$('#filters').classList.
 $('#srcSel').onchange=e=>{state.src=e.target.value;render();$('#filters').classList.remove('open')};
 $('#feeSel').onchange=e=>{state.fee=e.target.value;render();$('#filters').classList.remove('open')};
 const elderBtn=$('#elderBtn2');
-function setElder(on){document.body.classList.toggle('elder',on);elderBtn.textContent=on?'👵 長輩模式：開啟中（點此關閉）':'👵 長輩模式：字放大';localStorage.setItem('elder',on?'1':'0')}
+function setElder(on){document.body.classList.toggle('elder',on);document.documentElement.style.fontSize=on?'125%':'';elderBtn.textContent=on?'👵 長輩模式：開啟中（點此關閉）':'👵 長輩模式：字放大';localStorage.setItem('elder',on?'1':'0')}
 elderBtn.onclick=()=>setElder(!document.body.classList.contains('elder'));
 setElder(localStorage.getItem('elder')==='1');
 fetch('courses.json?t='+Date.now()).then(r=>r.json()).then(d=>{
