@@ -156,7 +156,7 @@ function render(){
     <div class="actions">
    <a class="reg" href="${esc(c.sourceUrl)}" target="_blank" rel="noopener">看詳情</a>
    ${phone?`<a href="tel:${phone[0].replaceAll('-','')}">📞 ${phone[0]}</a>`:''}
-   ${ics(c)?`<a href="#" data-ics="${esc(c.title)}" data-date="${esc(c.startDate)}" data-loc="${esc(c.location||'')}" data-desc="${esc([c.dateText,c.organizer,c.feeNote,c.regText,c.sourceUrl].filter(Boolean).join(' | '))}">📥 下載行事曆檔（Apple／Outlook 用）</a><a href="${gcal(c)}" target="_blank" rel="noopener">Google 日曆（開 Google 新增頁）</a>`:''}
+   ${ics(c)?`<a href="#" data-ics="${esc(c.title)}" data-date="${esc(c.startDate)}" data-loc="${esc(c.location||'')}" data-desc="${esc([c.dateText,c.organizer,c.feeNote,c.regText,c.sourceUrl].filter(Boolean).join(' | '))}">📅 加入手機行事曆</a><a href="${gcal(c)}" target="_blank" rel="noopener">Google 日曆</a>`:''}
    <button class="fav ${favs.has(c.sourceUrl)?'on':''}" data-fav="${esc(c.sourceUrl)}">★ 收藏</button>
   </div></article>`}).join('');
  document.querySelectorAll('[data-ics]').forEach(a=>a.onclick=e=>{e.preventDefault();
@@ -169,7 +169,7 @@ function render(){
   setTimeout(()=>URL.revokeObjectURL(url),3000);
   let t=document.getElementById('toast');
   if(!t){t=document.createElement('div');t.id='toast';t.style.cssText='position:fixed;left:16px;right:16px;bottom:20px;background:#14532d;color:#fff;padding:14px 16px;border-radius:14px;z-index:99;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.3)';document.body.appendChild(t)}
-  t.innerHTML='行事曆檔已下載，請開啟檔案加入行事曆。<br>若沒有下載，請改點「Google 日曆」。';
+  t.innerHTML='✓ 已下載，請點開下載的檔案，按「加入」就完成。<br>找不到檔案時，改點「Google 日曆」。';
   t.style.display='block';setTimeout(()=>t.style.display='none',5000);
  });
  document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{
