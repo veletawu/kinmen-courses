@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T10:40:18+08:00",
+ "updatedAt": "2026-12-24T11:10:00+08:00",
  "courses": [
   {
    "audience": "樂齡（55歲以上）",
@@ -181,13 +181,13 @@
    "audience": "年滿15歲失（待）業民眾",
    "category": "職訓就業",
    "dateText": "訓練期間：116/3/8至116/7/1（520小時）；116/2/24甄試",
-   "feeNote": "政府全額補助",
-   "location": "金門（詳見簡章）",
+   "feeNote": "免費（政府全額補助）",
+   "location": "金門縣金寧鄉伯玉路二段55號",
    "organizer": "勞動部勞動力發展署北基宜花金馬分署金門就業中心",
    "regDeadline": "2027-02-03",
    "regText": "報名：115/12/24至116/2/3，至台灣就業通查詢或洽金門就業中心082-311119轉8138熊小姐",
-   "sourceName": "金門獵報新聞網",
-   "sourceUrl": "https://kinmenhunternews.com/news/2651",
+   "sourceName": "台灣就業通職前訓練網",
+   "sourceUrl": "https://its.taiwanjobs.gov.tw/Course/Detail?ID=167150",
    "startDate": "2027-03-08",
    "summary": "520小時職業訓練，涵蓋電腦文書、網站建置、影音剪輯、3D動畫與AI輔助設計，輔導考取電腦軟體應用丙級證照，結訓提供就業媒合；符合資格者可申請職訓生活津貼。",
    "title": "數位軟體與AI應用班",
