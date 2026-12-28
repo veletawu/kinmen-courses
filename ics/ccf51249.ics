@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:ccf51249.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:看見學生、連結課程：金門高中教師團體動能與教學效能工作坊
+LOCATION:金門縣金城鎮光前路94號（金門高中-地理專科教室）
+DESCRIPTION:2027/1/15（五） | 國立金門高中 | 0元 | 2026/12/10起至2027/01/14止，開放線上報名 | https://www5.inservice.edu.tw/NAPP/CourseView.aspx?cid=5839354
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR

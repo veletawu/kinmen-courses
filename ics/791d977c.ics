@@ -6,8 +6,8 @@ UID:791d977c.ics@kinmen-courses
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:數位軟體與AI應用班
-LOCATION:金門（詳見簡章）
-DESCRIPTION:訓練期間：116/3/8至116/7/1（520小時）；116/2/24甄試 | 勞動部勞動力發展署北基宜花金馬分署金門就業中心 | 政府全額補助 | 報名：115/12/24至116/2/3，至台灣就業通查詢或洽金門就業中心082-311119轉8138熊小姐 | https://kinmenhunternews.com/news/2651
+LOCATION:金門縣金寧鄉伯玉路二段55號
+DESCRIPTION:訓練期間：116/3/8至116/7/1（520小時）；116/2/24甄試 | 勞動部勞動力發展署北基宜花金馬分署金門就業中心 | 免費（政府全額補助） | 報名：115/12/24至116/2/3，至台灣就業通查詢或洽金門就業中心082-311119轉8138熊小姐 | https://its.taiwanjobs.gov.tw/Course/Detail?ID=167150
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
