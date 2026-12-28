@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T09:12:40+08:00",
+ "updatedAt": "2026-12-28T09:38:00+08:00",
  "courses": [
   {
    "audience": "樂齡（55歲以上）",
@@ -82,20 +82,36 @@
    "sourceUrl": "https://moe.senioredu.moe.gov.tw/Home/News?side_nav=ContentSeniorCenter&load_url=SeniorCenterMoreNewsDataRead%3FseniorCenterMessageFileViewModel.enFormId%3DfybOC6wsiOyUTL7vBwH2cw_c_c"
   },
   {
-   "audience": "國中／國小／幼兒園校長、主任、組長、教師",
+   "audience": "國中 / 國小 / 幼兒園校長、主任、組長、教師",
    "category": "教師研習",
-   "dateText": "2027/1/6(三)（白天）",
-   "feeNote": "0元（無繳費）",
+   "dateText": "2027/1/6(三)至2027/1/6(三)",
+   "feeNote": "免費（繳費金額0元）",
    "location": "金門縣金寧鄉安美村安岐1號",
-   "organizer": "金門縣縣立金寧國中(小)",
+   "organizer": "金門縣 縣立金寧國中(小)",
    "regDeadline": "2027-01-04",
-   "regText": "2026/12/02(三)起至2027/01/04(一)止線上報名，1班20人",
-   "sourceName": "其他來源：全國教師在職進修資訊網",
+   "regText": "報名日期：2026/12/02(三)起至2027/01/04(一)止，開放線上報名",
+   "sourceName": "其他來源 全國教師在職進修資訊網",
    "sourceUrl": "https://www5.inservice.edu.tw/NAPP/CourseView.aspx?cid=5837942",
    "startDate": "2027-01-06",
-   "summary": "以ChatGPT與Google工具進行教師文書與評量實作的教師研習課程，由李佳融授課。",
+   "summary": "教師研習課程，實作 ChatGPT 與 Google 工具於教師文書與評量，並示範生成式 AI 協助彙整課堂紀錄與段考評量。",
    "title": "115年AI導入數位教學示範學校-ChatGPT × Google 教師文書與評量實作",
    "township": "金寧鄉"
+  },
+  {
+   "audience": "國中 / 國小校長、主任、組長、教師",
+   "category": "教師研習",
+   "dateText": "2027/1/7(四)至2027/1/7(四)",
+   "feeNote": "0元",
+   "location": "金門縣金湖鎮新湖里太湖路三段1號",
+   "organizer": "金門縣政府教育處",
+   "regDeadline": "2027-01-06",
+   "regText": "報名日期：2026/12/23(三)起至2027/01/06(三)止，開放線上報名",
+   "sourceName": "其他來源：全國教師在職進修資訊網",
+   "sourceUrl": "https://www5.inservice.edu.tw/NAPP/CourseView.aspx?cid=5850667",
+   "startDate": "2027-01-07",
+   "summary": "推動國際教育，說明116學年度國際教育補助計畫課程項目及國際教育教師共備社群撰寫之諮詢與實務經驗分享。",
+   "title": "[國際教育]116學年度國際教育補助計畫-課程項目撰寫工作坊",
+   "township": "金湖鎮"
   },
   {
    "audience": "符合資格之失業者，包括無勞保、工會勞保、漁保、農保者，持有有效居留證之無國籍失業者，15歲以上未滿18歲未就學未就業少年，長期失業者及特定對象失業者",
@@ -114,22 +130,6 @@
    "township": "金城鎮"
   },
   {
-   "audience": "國中／國小／幼兒園校長、業務承辦人、護理師等",
-   "category": "教師研習",
-   "dateText": "2027年1月8日（週五）",
-   "feeNote": "0元",
-   "location": "金門縣金沙鎮國中路61號",
-   "organizer": "金門縣立金沙國中",
-   "regDeadline": "2027-01-05",
-   "regText": "2026年12月16日至2027年1月5日開放線上報名",
-   "sourceName": "其他來源－全國教師在職進修資訊網",
-   "sourceUrl": "https://www5.inservice.edu.tw/NAPP/CourseView.aspx?cid=5845450",
-   "startDate": "2027-01-08",
-   "summary": "由謝榮鴻教授授課的健康促進學校共識會議暨增能研習，招收100人。參加對象為國中、國小及幼兒園校長、業務承辦人與護理師等。",
-   "title": "金門縣115學年度推動健康促進學校共識會議暨增能研習",
-   "township": "金沙鎮"
-  },
-  {
    "title": "教育處：古寧附幼辦古寧社區探索趣",
    "summary": "",
    "sourceName": "金門縣扎根零歲共同行事曆",
@@ -146,18 +146,18 @@
    "dateText": "2027-01-10 08:10"
   },
   {
-   "audience": "金門高中教職員",
+   "audience": "高中金門高中教職員",
    "category": "教師研習",
-   "dateText": "2027/1/15（五）",
-   "feeNote": "0元",
-   "location": "金門縣金城鎮光前路94號（金門高中-地理專科教室）",
+   "dateText": "2027年1月15日（週五）",
+   "feeNote": "免費（繳費金額0元）",
+   "location": "金門縣金城鎮光前路94號(金門高中-地理專科教室)",
    "organizer": "國立金門高中",
    "regDeadline": "2027-01-14",
-   "regText": "2026/12/10起至2027/01/14止，開放線上報名",
-   "sourceName": "其他來源：全國教師在職進修資訊網",
+   "regText": "報名日期：2026/12/10起至2027/01/14止，開放線上報名",
+   "sourceName": "其他來源 全國教師在職進修資訊網",
    "sourceUrl": "https://www5.inservice.edu.tw/NAPP/CourseView.aspx?cid=5839354",
    "startDate": "2027-01-15",
-   "summary": "透過外部講師引導與教師深度對話，協助將抽象的學生圖像轉化為具體課程設計與教學策略，並適度融入AI、SEL等工具，凝聚團隊向心力並提升教師教學自我效能感。",
+   "summary": "透過外部講師引導與教師深度對話，協助教師將學生圖像轉化為課程設計與教學策略，並融入AI、SEL等工具提升教學效能。",
    "title": "看見學生、連結課程：金門高中教師團體動能與教學效能工作坊",
    "township": "金城鎮"
   },
