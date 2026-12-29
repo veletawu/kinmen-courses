@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T08:31:42+08:00",
+ "updatedAt": "2026-12-29T09:06:27+08:00",
  "courses": [
   {
    "audience": "樂齡（55歲以上）",
@@ -144,6 +144,38 @@
    "summary": "由謝榮鴻教授授課的健康促進學校共識會議暨增能研習，招收100人。參加對象為國中、國小及幼兒園校長、業務承辦人與護理師等。",
    "title": "金門縣115學年度推動健康促進學校共識會議暨增能研習",
    "township": "金沙鎮"
+  },
+  {
+   "title": "115學年度推動適應體育講座——解密帕林匹克：探索運動員超越極限的勇氣與榮耀",
+   "startDate": "2027-01-09",
+   "dateText": "2027/1/9（六）09:30-11:30",
+   "location": "金門高中圖書館一樓自主學習教室",
+   "township": "金城鎮",
+   "organizer": "國立金門高級中學圖書館",
+   "audience": "教師、家長",
+   "category": "講座",
+   "feeNote": "費用未明示（詳見來源）",
+   "regText": "線上表單報名 https://forms.gle/eDPZR8J7zcSPQHJbA",
+   "regDeadline": "",
+   "sourceName": "金門教育fun學趣粉專",
+   "sourceUrl": "https://www.facebook.com/kmedufun/posts/pfbid0hkYGBTKYGZbHrVjjZqiEZWm6KNN7GD6Lv4iS4YVLBR7cJCxBm7YmuDE8PBCH3rwEl",
+   "summary": "適應體育專題講座，由國立臺灣大學蔡秀華教授主講帕林匹克運動員的故事與榮耀。"
+  },
+  {
+   "title": "打開名人書坊講座｜寫作，在家庭餐桌上（主講：洪愛珠）",
+   "startDate": "2027-01-09",
+   "dateText": "2027/1/9（六）14:00-16:00（13:30開放報到）",
+   "location": "國立金門大學圖資大樓－楊肅斌演講廳",
+   "township": "金寧鄉",
+   "organizer": "金門縣文化局（金門縣公共圖書館）",
+   "audience": "一般民眾（喜愛閱讀、文學及飲食文化者）",
+   "category": "講座",
+   "feeNote": "免費",
+   "regText": "線上報名 https://forms.gle/LfEuF9oxrgEivkbZ8 ，名額有限",
+   "regDeadline": "",
+   "sourceName": "金門縣公共圖書館粉專",
+   "sourceUrl": "https://www.facebook.com/KMPublicLib/posts/pfbid01FKyddT9YSkVwdPWjv9AVTC28PsacgkcGcRh8ERCcEoJwyccdyHZ75v2soepr2VLl",
+   "summary": "作家洪愛珠從家庭飲食記憶談寫作與世代傳承，結合家常料理與節慶餐桌故事。文化局藝起金門粉專亦有同一講座公告，去重保留一門。"
   },
   {
    "title": "蘭湖館親子活動：幼兒打擊樂－小星星",

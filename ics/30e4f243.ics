@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:30e4f243.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:打開名人書坊講座｜寫作，在家庭餐桌上（主講：洪愛珠）
+LOCATION:國立金門大學圖資大樓－楊肅斌演講廳
+DESCRIPTION:2027/1/9（六）14:00-16:00（13:30開放報到） | 金門縣文化局（金門縣公共圖書館） | 免費 | 線上報名 https://forms.gle/LfEuF9oxrgEivkbZ8 ，名額有限 | https://www.facebook.com/KMPublicLib/posts/pfbid01FKyddT9YSkVwdPWjv9AVTC28PsacgkcGcRh8ERCcEoJwyccdyHZ75v2soepr2VLl
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR

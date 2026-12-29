@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:d420b54b.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:115學年度推動適應體育講座——解密帕林匹克：探索運動員超越極限的勇氣與榮耀
+LOCATION:金門高中圖書館一樓自主學習教室
+DESCRIPTION:2027/1/9（六）09:30-11:30 | 國立金門高級中學圖書館 | 費用未明示（詳見來源） | 線上表單報名 https://forms.gle/eDPZR8J7zcSPQHJbA | https://www.facebook.com/kmedufun/posts/pfbid0hkYGBTKYGZbHrVjjZqiEZWm6KNN7GD6Lv4iS4YVLBR7cJCxBm7YmuDE8PBCH3rwEl
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR
