@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:1f54f1c9.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:蘭湖館親子活動：體能大挑戰－超級運動會
+LOCATION:金門縣托育資源中心（蘭湖館），金湖鎮瓊林里瓊徑路35號
+DESCRIPTION:2027/1/7（四）10:00-10:40 | 金門縣政府社會處（金門縣托育資源中心蘭湖館） | 免費（托育資源中心） | 線上報名 https://forms.gle/xcqyFiUQn8kJCMCd6 ，錄取名單於活動前5日公布於粉專，洽詢 082-337733 | https://facebook.com/61581150400481/posts/pfbid029a9QQsWp7X6cSDnYxKGBastEyXyp5iKGJZ43oe6LNhsi6zjjPmf873WL9jKVD7q7l/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR

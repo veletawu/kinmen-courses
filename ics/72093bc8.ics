@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:72093bc8.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:蘭湖館親職講座：是誰綁架你的育兒焦慮
+LOCATION:金門縣托育資源中心（蘭湖館），金湖鎮瓊林里瓊徑路35號
+DESCRIPTION:2027/1/21（四）09:30 | 金門縣政府社會處（金門縣托育資源中心蘭湖館） | 免費（托育資源中心） | 活動前一週週二上午9點開放報名，報名連結公布於蘭湖館粉專，洽詢 082-337733 | https://facebook.com/61581150400481/posts/pfbid02rQ3EP7gH2Drs7DpkxHuWBJHE55xDArxHQ7RSwrV8Hq39TUS5FTBW8TzKVBkcnxP5l/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR

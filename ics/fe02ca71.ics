@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:fe02ca71.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:[國際教育]116學年度國際教育補助計畫-課程項目撰寫工作坊
+LOCATION:金門縣金湖鎮新湖里太湖路三段1號
+DESCRIPTION:2027/1/7(四)至2027/1/7(四) | 金門縣政府教育處 | 0元 | 報名日期：2026/12/23(三)起至2027/01/06(三)止，開放線上報名 | https://www5.inservice.edu.tw/NAPP/CourseView.aspx?cid=5850667
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR
