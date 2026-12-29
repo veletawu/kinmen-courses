@@ -1,0 +1,17 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:0dc6fb57.ics@kinmen-courses
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:「金家幸福」Podcast線上課程第五集上架，臉書留言抽獎送圖書禮券、茄芷袋、收納袋、杯墊、金酒等精美小禮
+LOCATION:線上
+DESCRIPTION:2026-12-30 | 金門縣扎根零歲推動小組 | 免費（詳見來源） |  | https://www.google.com/calendar/event?eid=NzkzYWlpc2thbmNhZHFvNzhma2w2YmgzNWogZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
+END:VEVENT
+END:VCALENDAR

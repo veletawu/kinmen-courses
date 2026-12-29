@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T09:06:27+08:00",
+ "updatedAt": "2026-12-29T09:26:55+08:00",
  "courses": [
   {
    "audience": "樂齡（55歲以上）",
@@ -64,6 +64,22 @@
    "regText": "洽詢電話 082-335983",
    "summary": "樂齡手作課程。",
    "sourceUrl": "https://moe.senioredu.moe.gov.tw/Home/News?side_nav=ContentSeniorCenter&load_url=SeniorCenterMoreNewsDataRead%3FseniorCenterMessageFileViewModel.enFormId%3Do1VCgjjy3mK4pIs_aTfVKEQ_c_c"
+  },
+  {
+   "title": "「金家幸福」Podcast線上課程第五集上架，臉書留言抽獎送圖書禮券、茄芷袋、收納袋、杯墊、金酒等精美小禮",
+   "summary": "",
+   "sourceName": "金門縣扎根零歲共同行事曆",
+   "category": "親子課程",
+   "audience": "親子（0-6歲幼兒及家長）",
+   "organizer": "金門縣扎根零歲推動小組",
+   "feeNote": "免費（詳見來源）",
+   "regText": "",
+   "regDeadline": "",
+   "sourceUrl": "https://www.google.com/calendar/event?eid=NzkzYWlpc2thbmNhZHFvNzhma2w2YmgzNWogZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn",
+   "township": "線上",
+   "location": "線上",
+   "startDate": "2026-12-30",
+   "dateText": "2026-12-30"
   },
   {
    "audience": "國中／國小／幼兒園校長、主任、組長、教師",
@@ -288,6 +304,22 @@
    "location": "金門縣托育資源中心（蘭湖館），金湖鎮瓊林里瓊徑路35號",
    "startDate": "2027-01-28",
    "dateText": "2027/1/28（四）10:00-10:40"
+  },
+  {
+   "title": "「金家幸福」Podcast線上課程第六集上架，臉書留言抽獎送圖書禮券、茄芷袋、收納袋等精美小禮",
+   "summary": "",
+   "sourceName": "金門縣扎根零歲共同行事曆",
+   "category": "親子課程",
+   "audience": "親子（0-6歲幼兒及家長）",
+   "organizer": "金門縣扎根零歲推動小組",
+   "feeNote": "免費（詳見來源）",
+   "regText": "",
+   "regDeadline": "",
+   "sourceUrl": "https://www.google.com/calendar/event?eid=NTJsOHAzczIyZjdzYnBlMDRhcDYyODNiZmYgZTQ0ODMwYzNkM2NjYmQ1YWU3N2QwNzNjOGNmNTIyMzhmY2I2NTRmYWUwOWJjNjVjY2U1NmU4OWRmNDc3MWE0NUBn",
+   "township": "線上",
+   "location": "線上",
+   "startDate": "2027-01-29",
+   "dateText": "2027-01-29"
   },
   {
    "title": "蘭湖館親子活動：闖關大挑戰－古龍頭團圓過好年",
