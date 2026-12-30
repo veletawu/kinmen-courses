@@ -8,5 +8,10 @@ DTEND;VALUE=DATE:20270126
 SUMMARY:五年級寒假英語營隊「Splash! 海洋E行動 / Splash! English by the Sea」
 LOCATION:金湖國小－金門縣英語教育資源中心
 DESCRIPTION:2027/1/25（一）-1/27（三）每日09:00-16:00（報到08:45-09:00） | 金門縣政府教育處（承辦：金門縣英語教育資源中心） | 費用未明示（詳見來源） | 2026/12/31上午10:00起線上表單報名 https://reurl.cc/ll9WrA ，額滿為止；錄取公告2027/1/6；正取者須繳保證金（金額未明示，全程參與或請假未達2日者活動後全額退還），2027/1/11 15:00前現金繳至金湖國小英語教育資源中心；洽詢 082-325630 #52162 | https://www.facebook.com/kmedufun/posts/pfbid02GfsHavsA4nKUv5YX2JCEQyYqnzbH2PMYDp9QzLWLf2eLA13u2HGDAbigj94aLMxTl
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天有課程
+END:VALARM
 END:VEVENT
 END:VCALENDAR
