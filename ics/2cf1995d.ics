@@ -1,0 +1,12 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:2cf1995d.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:2027年美術冬令營「創藝無限」
+LOCATION:金城鎮公所三樓大會議室
+DESCRIPTION:2027/1/25-1/29、2/1-2/2（共7天）；上午班08:30-11:30、下午班13:30-16:30 | 金門縣金城鎮公所 | 報名費用每位學員新臺幣300元 | https://www.facebook.com/jinchengoffice/posts/pfbid02sRzaNCq3VwLAqRGnAqNwKAnfw9FwK6cdYJQCSETuDoTbWsf93XPrM9d4mWUZaQhbl
+END:VEVENT
+END:VCALENDAR

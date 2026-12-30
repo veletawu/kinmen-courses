@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T09:05:49+08:00",
+ "updatedAt": "2026-12-30T11:20:00+08:00",
  "courses": [
   {
    "audience": "樂齡（55歲以上）",
@@ -304,6 +304,22 @@
    "location": "金門縣托育資源中心（蘭湖館），金湖鎮瓊林里瓊徑路35號",
    "startDate": "2027-01-21",
    "dateText": "2027/1/21（四）09:30"
+  },
+  {
+   "title": "2027年美術冬令營「創藝無限」",
+   "summary": "平面繪畫、水墨書法、立體黏土捏塑，共7天。",
+   "sourceName": "金城今晨（金城鎮公所粉專）",
+   "category": "兒童營隊課程",
+   "audience": "限設籍金城鎮或就讀本鎮轄區國小學童；上午班國小1～3年級、下午班國小4～6年級，每班上限20人",
+   "organizer": "金門縣金城鎮公所",
+   "feeNote": "報名費用每位學員新臺幣300元",
+   "regText": "僅受理線上報名，2027年1月2日上午10:00開放、額滿為止，報名 https://www.beclass.com/rid=31529066b07a870ce621 ；繳費1月4日13:30起至1月8日上班時間至金城鎮公所社會課；洽詢 082-325058 分機505",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/jinchengoffice/posts/pfbid02sRzaNCq3VwLAqRGnAqNwKAnfw9FwK6cdYJQCSETuDoTbWsf93XPrM9d4mWUZaQhbl",
+   "township": "金城鎮",
+   "location": "金城鎮公所三樓大會議室",
+   "startDate": "2027-01-25",
+   "dateText": "2027/1/25-1/29、2/1-2/2（共7天）；上午班08:30-11:30、下午班13:30-16:30"
   },
   {
    "title": "五年級寒假英語營隊「Splash! 海洋E行動 / Splash! English by the Sea」",
