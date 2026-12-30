@@ -1,0 +1,12 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:7564692a.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:蘭湖親子館外展服務（金湖鎮圖書館站）｜親子同樂活動、二手玩具交換
+LOCATION:金湖鎮圖書館（金湖鎮林森路6-2號）
+DESCRIPTION:2027/1/9（六）15:00-16:00 | 金門縣政府社會處（金門縣托育資源中心蘭湖館） | 免費（托育資源中心） | 線上表單報名 https://forms.gle/3xgcrQcrq4YEhv358 ，洽詢 082-337733 | https://www.facebook.com/permalink.php?story_fbid=pfbid0nJHa1FQGgCnLQkS6z2LvJopYgLrEjW6mX7ZnLsmQFCWWgZqwD1WquNvXEezkgYTpl&id=61581150400481
+END:VEVENT
+END:VCALENDAR
