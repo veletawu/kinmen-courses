@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T08:30:38+08:00",
+ "updatedAt": "2026-12-31T09:06:00+08:00",
  "courses": [
   {
    "audience": "樂齡（55歲以上）",
@@ -34,6 +34,22 @@
    "sourceUrl": "https://moe.senioredu.moe.gov.tw/Home/News?side_nav=ContentSeniorCenter&load_url=SeniorCenterMoreNewsDataRead%3FseniorCenterMessageFileViewModel.enFormId%3Do1VCgjjy3mK4pIs_aTfVKEQ_c_c"
   },
   {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館日常小活動：寶寶生活語言屋",
+   "summary": "每週二日常小活動，認識吃飯、洗澡、刷牙等日常生活。",
+   "audience": "親子（0-3歲寶寶及家長）",
+   "startDate": "2027-01-05",
+   "dateText": "2027/1/5、1/12、1/19、1/26（週二）10:00-10:30",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/FRpufgpjNgVLEKn8A"
+  },
+  {
    "audience": "國中／國小／幼兒園校長、主任、組長、教師",
    "category": "教師研習",
    "dateText": "2027/1/6(三)（白天）",
@@ -48,6 +64,22 @@
    "summary": "以ChatGPT與Google工具進行教師文書與評量實作的教師研習課程，由李佳融授課。",
    "title": "115年AI導入數位教學示範學校-ChatGPT × Google 教師文書與評量實作",
    "township": "金寧鄉"
+  },
+  {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館日常小活動：奶娃爬爬大擂台",
+   "summary": "每週三日常小活動，爬行挑戰與肢體協調。",
+   "audience": "親子（0-3歲寶寶及家長）",
+   "startDate": "2027-01-06",
+   "dateText": "2027/1/6、1/13、1/20、1/27（週三）10:00-10:30",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/3ks4nEVgcfbUvGxEA"
   },
   {
    "audience": "國中 / 國小校長、主任、組長、教師",
@@ -82,6 +114,22 @@
    "dateText": "2027/1/7（四）10:00-10:40"
   },
   {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館日常小活動：醫起玩繪本",
+   "summary": "每週四日常小活動，健康繪本與創意手作。",
+   "audience": "親子（4-6歲幼兒及家長）",
+   "startDate": "2027-01-07",
+   "dateText": "2027/1/7、1/14、1/21、1/28（週四）16:00-16:30",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/W2dooUNDzwwvu9Sj7"
+  },
+  {
    "audience": "符合資格之失業者，包括無勞保、工會勞保、漁保、農保者，持有有效居留證之無國籍失業者，15歲以上未滿18歲未就學未就業少年，長期失業者及特定對象失業者",
    "category": "職訓就業",
    "dateText": "116年1月8日至4月4日，每星期上課五天，每日8小時（08:00-12:00、13:00-17:00），總計360小時，實際上課日依課表為準",
@@ -112,6 +160,22 @@
    "summary": "由謝榮鴻教授授課的健康促進學校共識會議暨增能研習，招收100人。參加對象為國中、國小及幼兒園校長、業務承辦人與護理師等。",
    "title": "金門縣115學年度推動健康促進學校共識會議暨增能研習",
    "township": "金沙鎮"
+  },
+  {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館日常小活動：故事交朋友",
+   "summary": "每週五日常小活動，繪本與分享遊戲。",
+   "audience": "親子（0-3歲幼兒及家長）",
+   "startDate": "2027-01-08",
+   "dateText": "2027/1/8、1/15、1/22、1/29（週五）10:00-10:30",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/vive2ixpSmzXG84x9"
   },
   {
    "title": "115學年度推動適應體育講座——解密帕林匹克：探索運動員超越極限的勇氣與榮耀",
@@ -194,6 +258,22 @@
    "dateText": "2027-01-10 08:10"
   },
   {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館親職教育工作坊：情緒工作坊",
+   "summary": "與台灣生命之光協會合辦，認識孩子情緒與同理回應。",
+   "audience": "親子（3-6歲幼兒及家長）",
+   "startDate": "2027-01-10",
+   "dateText": "2027/1/10（日）09:00-11:00",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/oj54sPc8Pi9koeLq5"
+  },
+  {
    "title": "蘭湖館親子活動：小小探險員",
    "summary": "116年第一季「來去古龍頭」親子活動。",
    "sourceName": "金門縣托育資源中心蘭湖館粉專",
@@ -224,6 +304,22 @@
    "summary": "透過外部講師引導與教師深度對話，協助將抽象的學生圖像轉化為具體課程設計與教學策略，並適度融入AI、SEL等工具，凝聚團隊向心力並提升教師教學自我效能感。",
    "title": "看見學生、連結課程：金門高中教師團體動能與教學效能工作坊",
    "township": "金城鎮"
+  },
+  {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館親子共讀：巴巴魯吃壞肚子",
+   "summary": "親子共讀，認識健康與衛生習慣，15組。",
+   "audience": "親子（4-6歲幼兒及家長，15組）",
+   "startDate": "2027-01-17",
+   "dateText": "2027/1/17（日）10:00-11:00",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/ADeBM7E1q98eTQnj8"
   },
   {
    "title": "蘭湖館親子活動：小小藝術家－咩咩迎新年",
@@ -272,6 +368,54 @@
    "location": "金門縣托育資源中心（蘭湖館），金湖鎮瓊林里瓊徑路35號",
    "startDate": "2027-01-21",
    "dateText": "2027/1/21（四）09:30"
+  },
+  {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館發展評估：醫遊FUN心玩",
+   "summary": "金門醫院兒科醫師帶領闖關，關注孩子發展，20組。",
+   "audience": "親子（0-3歲幼兒及家長，20組）",
+   "startDate": "2027-01-21",
+   "dateText": "2027/1/21（四）09:00-11:00",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/cZpWwMk7fMe8dTTS6"
+  },
+  {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館親子活動：Brush, Brush, Brush！刷出健康好牙齒",
+   "summary": "Emily老師英文歌曲繪本，認識刷牙知識，15組。",
+   "audience": "親子（2-4歲幼兒及家長，15組）",
+   "startDate": "2027-01-23",
+   "dateText": "2027/1/23（六）10:00-11:00",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/nxpXyHEL2L4nzfvL6"
+  },
+  {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館親子活動：細菌退散！洗手小尖兵出動囉！",
+   "summary": "Emily老師健康任務，養成勤洗手習慣，15組。",
+   "audience": "親子（4-6歲幼兒及家長，15組）",
+   "startDate": "2027-01-24",
+   "dateText": "2027/1/24（日）10:00-11:00",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/KAR5hPy6aMkceZw4A"
   },
   {
    "title": "2027年美術冬令營「創藝無限」",
@@ -352,6 +496,22 @@
    "location": "金門縣托育資源中心（蘭湖館），金湖鎮瓊林里瓊徑路35號",
    "startDate": "2027-01-30",
    "dateText": "2027/1/30（六）10:00-11:00"
+  },
+  {
+   "sourceName": "金門縣金湖托育資源中心醫遊館粉專",
+   "category": "親子課程",
+   "organizer": "金門縣政府社會處（金門縣金湖托育資源中心醫遊館）",
+   "feeNote": "費用未明示（詳見來源）",
+   "regDeadline": "",
+   "sourceUrl": "https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl",
+   "township": "金湖鎮",
+   "location": "金門縣金湖托育資源中心（醫遊館）",
+   "title": "醫遊館親子活動：歡樂迎新年",
+   "summary": "感受新年氣氛，體驗年節樂趣，15組。",
+   "audience": "親子（0-2歲幼兒及家長，15組）",
+   "startDate": "2027-01-31",
+   "dateText": "2027/1/31（日）10:00-11:00",
+   "regText": "1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/Ad2DEF6SAPjHmhs38"
   },
   {
    "audience": "年滿15歲失（待）業民眾",

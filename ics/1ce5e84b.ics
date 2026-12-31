@@ -1,0 +1,11 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:ics/1ce5e84b.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270123
+SUMMARY:醫遊館親子活動：Brush, Brush, Brush！刷出健康好牙齒
+LOCATION:金門縣金湖托育資源中心（醫遊館）
+DESCRIPTION:2027/1/23（六）10:00-11:00 1/2（六）上午9:00開放線上報名，洽詢 082-336029，報名表單 https://forms.gle/nxpXyHEL2L4nzfvL6 https://www.facebook.com/Jinhubaby/posts/pfbid02UvHF2zLQdPhojYuLoYcEfaLZ7WZHigLUU88YRq1TFvZ3t4SFYPBBbucwwrnupGkwl
+END:VEVENT
+END:VCALENDAR
