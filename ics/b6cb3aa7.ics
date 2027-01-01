@@ -1,0 +1,12 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:b6cb3aa7.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:115學年度精進教學品質計畫數位工具輔助發展在地化課程設計工作坊暨優良教學示例推廣計畫
+LOCATION:本縣國教輔導團（城中圖書館四樓），金門縣金城鎮
+DESCRIPTION:2027年1月5日（星期二）08:40-17:30 | 金門縣政府教育處 | 免費（0元） | 2026年12月29日起至2027年1月4日止，開放線上報名 | https://www4.inservice.edu.tw/NAPP/CourseView.aspx?cid=5852570
+END:VEVENT
+END:VCALENDAR

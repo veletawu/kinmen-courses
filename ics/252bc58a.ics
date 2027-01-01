@@ -1,0 +1,12 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:252bc58a.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:2027年1月中英文故事屋（主題：SDGs1&2 消除飢餓及終結貧窮）
+LOCATION:金門縣公共圖書館
+DESCRIPTION:2027/1/9、1/16、1/23、1/30（週六兒童外文故事）、1/10、1/17、1/24、1/31（週日兒童中文故事）10:00-11:00，共8場 | 金門縣公共圖書館 | 費用未明示（詳見來源） | 不用報名，現場入座即可 | https://www.facebook.com/KMPublicLib/posts/pfbid0xcsU5BrudP8PXvWfgo9RivD5uP9CFBhV9jfHVhzgUMynMGRnUKcDZ7b845ePijCbl
+END:VEVENT
+END:VCALENDAR
