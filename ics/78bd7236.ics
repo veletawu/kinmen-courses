@@ -1,0 +1,12 @@
+﻿BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kinmen-courses//TW
+BEGIN:VEVENT
+UID:78bd7236.ics@kinmen-courses
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:生成式AI設計與數位出版應用（假日班）（金門）第1期
+LOCATION:金門（詳細地點以在職訓練網招生簡章為準）
+DESCRIPTION:116/07/10至116/11/16，週六或日08:10-16:35，共96小時，預訓22人 | 勞動部勞動力發展署北基宜花金馬分署 | 政府補助，學員自付2\,200元（補助比例以在職訓練網招生簡章為準） | 報名116/04/01至116/06/18，預定甄試116/07/03（以甄試通知單為準），至勞動部在職訓練網 ojt.wda.gov.tw 線上報名 | https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvOTEyNy8xNTU5L2MyYzkyNTYzLWM3YjEtNDAxZS04YzVkLWM2YTg4MzFiMDNmNS5wZGY%3d&n=MTE26Ieq6L6m5Zyo6IG36ZaL54%2bt6aCQ5a6a6KGoKOWMl%2bWIhue9sikucGRm
+END:VEVENT
+END:VCALENDAR

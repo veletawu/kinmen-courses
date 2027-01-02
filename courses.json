@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T08:31:00+08:00",
+ "updatedAt": "2027-01-02T09:35:09+08:00",
  "courses": [
   {
    "title": "115學年度精進教學品質計畫數位工具輔助發展在地化課程設計工作坊暨優良教學示例推廣計畫",
@@ -544,6 +544,38 @@
    "summary": "520小時職業訓練，涵蓋電腦文書、網站建置、影音剪輯、3D動畫與AI輔助設計，輔導考取電腦軟體應用丙級證照，結訓提供就業媒合；符合資格者可申請職訓生活津貼。",
    "title": "數位軟體與AI應用班",
    "township": "金城鎮"
+  },
+  {
+   "title": "AI數位辦公進階應用（假日班）（金門）第1期",
+   "startDate": "2027-03-13",
+   "dateText": "116/03/13至116/06/26，週六或日08:10-16:35，共80小時，預訓22人",
+   "location": "金門（詳細地點以在職訓練網招生簡章為準）",
+   "township": "",
+   "organizer": "勞動部勞動力發展署北基宜花金馬分署",
+   "audience": "在職勞工（資格以招生簡章為準）",
+   "category": "職訓就業",
+   "feeNote": "政府補助，學員自付1,840元（補助比例以在職訓練網招生簡章為準）",
+   "regText": "報名115/12/01至116/02/19，預定甄試116/03/06（以甄試通知單為準），至勞動部在職訓練網 ojt.wda.gov.tw 線上報名",
+   "regDeadline": "2027-02-19",
+   "sourceName": "勞動部勞動力發展署北基宜花金馬分署",
+   "sourceUrl": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvOTEyNy8xNTU5L2MyYzkyNTYzLWM3YjEtNDAxZS04YzVkLWM2YTg4MzFiMDNmNS5wZGY%3d&n=MTE26Ieq6L6m5Zyo6IG36ZaL54%2bt6aCQ5a6a6KGoKOWMl%2bWIhue9sikucGRm",
+   "summary": "自辦在職訓練：文書處理技能、Canva入門與版型介紹、電腦軟體應用乙級檢定試題解析。"
+  },
+  {
+   "title": "生成式AI設計與數位出版應用（假日班）（金門）第1期",
+   "startDate": "2027-07-10",
+   "dateText": "116/07/10至116/11/16，週六或日08:10-16:35，共96小時，預訓22人",
+   "location": "金門（詳細地點以在職訓練網招生簡章為準）",
+   "township": "",
+   "organizer": "勞動部勞動力發展署北基宜花金馬分署",
+   "audience": "在職勞工（資格以招生簡章為準）",
+   "category": "職訓就業",
+   "feeNote": "政府補助，學員自付2,200元（補助比例以在職訓練網招生簡章為準）",
+   "regText": "報名116/04/01至116/06/18，預定甄試116/07/03（以甄試通知單為準），至勞動部在職訓練網 ojt.wda.gov.tw 線上報名",
+   "regDeadline": "2027-06-18",
+   "sourceName": "勞動部勞動力發展署北基宜花金馬分署",
+   "sourceUrl": "https://ws.wda.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvMzA4L3JlbGZpbGUvOTEyNy8xNTU5L2MyYzkyNTYzLWM3YjEtNDAxZS04YzVkLWM2YTg4MzFiMDNmNS5wZGY%3d&n=MTE26Ieq6L6m5Zyo6IG36ZaL54%2bt6aCQ5a6a6KGoKOWMl%2bWIhue9sikucGRm",
+   "summary": "自辦在職訓練：電子書排版、AI創意設計、Photoshop影像處理與Illustrator向量繪圖、印前製程丙級術科試題解析。"
   },
   {
    "audience": "國小中年級、國小高年級、國中",
